@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Data & reports (regenerated)
+data/*.csv
+data/*.xlsx
+reports/*.csv
+reports/*.xlsx
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
