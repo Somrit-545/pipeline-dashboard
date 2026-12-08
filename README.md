@@ -28,20 +28,23 @@ analytics roles in energy infrastructure.
 ---
 
 ## Project Structure
+
+```text
 pipeline-dashboard/
-├── .gitignore
-├── README.md
-├── requirements.txt
-├── data/
-│   └── .gitkeep
-├── reports/
-│   └── .gitkeep
-└── src/
-    ├── __init__.py
-    ├── simulate_data.py
-    ├── clean_data.py
-    ├── analyze.py
-    └── app.py
+|-- .gitignore
+|-- README.md
+|-- requirements.txt
+|-- data/
+|   `-- .gitkeep
+|-- reports/
+|   `-- .gitkeep
+`-- src/
+    |-- __init__.py
+    |-- simulate_data.py
+    |-- clean_data.py
+    |-- analyze.py
+    `-- app.py
+```
 
 ---
 
